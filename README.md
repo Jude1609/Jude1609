@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Jude Victor A. — Embedded, Robotics, ROS 2, Assistive Tech" width="100%" />
+</p>
+
 # Hi, I'm Jude Victor 👋
 
 **Electrical & Electronics Engineering student (BE.EEE, 2027)** building **robotics, embedded systems, and assistive technology** — from firmware and sensors to ROS 2 autonomy and working hardware prototypes.
