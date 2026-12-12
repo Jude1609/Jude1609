@@ -31,13 +31,22 @@ I like turning ideas into devices that actually move, sense, and help people.
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[EMG Finger Control](https://github.com/Jude1609/emg-finger-control)** | Real-time finger-gesture recognition from EMG signals → assistive/prosthetic control | Python, scikit-learn, ESP32, NPG-Lite |
 | **[AMR — ROS 2](https://github.com/Jude1609/amr_ros2_ws)** | Autonomous mobile robot: SLAM, Nav2, docking & trolley movement with web HMI | ROS 2 Humble, Nav2, OpenCV, Raspberry Pi |
-| **[IMU-Controlled Gesture Vehicle](https://github.com/Jude1609)** | Motion-controlled vehicle with sub-100 ms latency and calibrated filtering | Arduino, IMU, embedded C |
-| **5-DOF Prosthetic Hand** | Custom servo logic, multi-finger actuation, 200+ cycles, ~40% lower BOM | Embedded, servos, 3D printing |
+| **[Industrial AMR](https://github.com/Jude1609/industrial-amr)** | Industrial material-transport AMR (team won 🥈 2nd Prize, National INNOVATHON 2026) | Embedded, motor control, sensors |
+| **[EMG Finger Control](https://github.com/Jude1609/emg-finger-control)** | Real-time finger-gesture recognition from EMG signals → assistive/prosthetic control | Python, scikit-learn, ESP32, NPG-Lite |
+| **[IMU Gesture-Controlled Robot](https://github.com/Jude1609/imu-gesture-controlled-robot)** | IMU glove → wireless hand-gesture control of a vehicle in real time | IMU, wireless, motor driver, embedded C |
+| **[Blind Stick](https://github.com/Jude1609/blind-stick)** | Assistive smart cane with obstacle detection + real-time alerts | Embedded, range sensing, accessibility |
+| **[Steel Plant Inspection Robot](https://github.com/Jude1609/steel-plant-inspection-robot)** | Mobile robot for inspection in hazardous steel-plant zones | Embedded, sensors, mobile platform |
+| **[IoT Heart Blood Pump](https://github.com/Jude1609/iot-heart-blood-pump)** | Blood-pump prototype with embedded sensing + remote telemetry | IoT, embedded, sensors |
+| **[Road Reflector Insertion Robot](https://github.com/Jude1609/road-reflector-insertion-robot)** | Automated placement of road reflectors at fixed spacing | Mechatronics, fabrication, motor control |
 | **[ESP32 Moisture Sensor](https://github.com/Jude1609/esp32_moisture_sensor)** | Auto-irrigation with soil moisture sensing and relay control | ESP8266/ESP32, Arduino |
 | **[Flood Alert System](https://github.com/Jude1609/flood_alert_system)** | GSM SMS alert + audio alarm for flood detection | ESP32, SIM800L, ISD1820 |
 | **[MAX7219 Parola Display](https://github.com/Jude1609/max7219_parola_display)** | Scrolling motor-temperature warning display | ESP32, MD_Parola, SPI |
+
+### 🏆 Highlights
+- 🥈 **2nd Prize — National INNOVATHON 2026** (St. Joseph's College, Trichy) for an autonomous mobile robot
+- **Shortlisted — HORIZONXT 2026** deep-tech hackathon (industrial AMR fleet coordination)
+- Presented a **robotics & automation workshop** at SRM TRP Engineering College
 
 ---
 
